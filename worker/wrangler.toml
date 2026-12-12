@@ -4,3 +4,9 @@ compatibility_date = "2026-11-01"
 
 [vars]
 GH_REPO = "notforme348/utoober"   # change this
+ORDER_REF = "nitroflare-order"    # temporary while testing on this branch
+
+# Create with: npx wrangler kv namespace create STATE
+[[kv_namespaces]]
+binding = "STATE"
+id = "3f1d3b4683ad4f96b968cdd58781af15"
